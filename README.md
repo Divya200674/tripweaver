@@ -46,5 +46,5 @@ TripWeaver is a full-stack AI-powered travel planning and booking platform desig
 
 ## Author
 
-**M. Suvarna**
-B.Tech CSE (AIML) | Aspiring Software Developer | Full-Stack Developer
+**Ch.Divya**
+B.Tech CSE  | Aspiring Software Developer | Full-Stack Developer
